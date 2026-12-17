@@ -1,3 +1,0 @@
-Checked IPv4 addressing, subnet details, ping loss, and listening sockets.
-Practiced background/foreground jobs, suspending with Ctrl+Z, and terminating processes.
-Tracked changes with Git branches, revert, tags, and GitHub.
